@@ -2,6 +2,7 @@
 
 1. Install go - https://golang.org/doc/install
 1. Clone repo - https://github.com/countertenor/mozart
+1. Run the command `export PATH=$PATH:$(go env GOPATH)/bin)`
 1. Checkout custom branch - `git checkout custom`
 1. Custom folder location:
     ```
