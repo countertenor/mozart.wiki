@@ -23,8 +23,6 @@
 statik/util.go:11:2: no matching versions for query "latest"
 ```
 ### Solution
-```
-go get github.com/rakyll/statik and add your $GOPATH/bin to $PATH
 
-go env GOPATH - to find out $GOPATH
-```
+1. Run the command `export PATH=$PATH:$(go env GOPATH)/bin)` (Please note - to make it persistent, you will have to add the command to your .bashrc)
+1. Run `go get github.com/rakyll/statik`
