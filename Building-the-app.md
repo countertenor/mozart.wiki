@@ -14,4 +14,14 @@
 1. make build-all - builds binaries for linux, mac and centOS, inside bin directory. 
 
 ## Troubleshooting
+
+### Issue
+```
+statik/util.go:11:2: no matching versions for query "latest"
+```
+### Solution
+```
 go get github.com/rakyll/statik and add your $GOPATH/bin to $PATH
+
+go env GOPATH - to find out $GOPATH
+```
