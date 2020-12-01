@@ -11,7 +11,8 @@
         │   ├── 00-script1.sh
         │   └── 10-script2.sh
     ```
-1. make build-all - builds binaries for linux, mac and centOS, inside bin directory. 
+1. CD to cloned repo
+1. `make build-all` - builds binaries for linux, mac and centOS, inside bin directory. 
 
 ## Troubleshooting
 
