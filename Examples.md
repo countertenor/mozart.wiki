@@ -17,3 +17,11 @@ subprocess.call(['python', 'py1.py'])
 if os.path.exists("py1.py"):
   os.remove("py1.py")
 ```
+
+```
+DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" &> /dev/null && pwd -P )"
+echo "$DIR"
+{{writeContentToFile .a "abc.sh"}}
+./abc.sh
+rm abc.sh
+```
